@@ -1,0 +1,10 @@
+{
+  "$schema": "../manifest.schema.json",
+  "api": 2,
+  "id": "photomind.shortcuts",
+  "version": "1.0.0",
+  "name": "自定义快捷键",
+  "description": "搜索命令、录入新按键、检查冲突，按项或全部恢复默认。",
+  "view": "settings.shortcuts",
+  "permissions": ["shortcuts.configure"]
+}
